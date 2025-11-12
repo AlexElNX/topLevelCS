@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|d:\\programming\\c\u002B\u002B itstep\\vs\\dz3\\dz3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|solutionrelative:dz3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|d:\\programming\\c\u002B\u002B itstep\\vs\\dz3\\dz3\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|solutionrelative:dz3\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|d:\\programming\\c\u002B\u002B itstep\\vs\\dz3\\dz3\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|solutionrelative:dz3\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|d:\\programming\\c\u002B\u002B itstep\\vs\\dz3\\dz3\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA4EB5A-BB50-495A-A25F-1EC507DD56F6}|dz3\\dz3.csproj|solutionrelative:dz3\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Magazine.cs",
+              "RelativeDocumentMoniker": "dz3\\Magazine.cs",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Magazine.cs",
+              "RelativeToolTip": "dz3\\Magazine.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAuwCoAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T06:07:50.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Website.cs",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Website.cs",
+              "RelativeDocumentMoniker": "dz3\\Website.cs",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Website.cs",
+              "RelativeToolTip": "dz3\\Website.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:43:45.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Square.cs",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Square.cs",
+              "RelativeDocumentMoniker": "dz3\\Square.cs",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Square.cs",
+              "RelativeToolTip": "dz3\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T05:29:43.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Program.cs",
+              "RelativeDocumentMoniker": "dz3\\Program.cs",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B Itstep\\VS\\dz3\\dz3\\Program.cs",
+              "RelativeToolTip": "dz3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T05:25:48.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

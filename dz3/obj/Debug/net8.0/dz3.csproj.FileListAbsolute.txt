@@ -1,0 +1,14 @@
+D:\Programming\C++ Itstep\VS\dz3\dz3\bin\Debug\net8.0\dz3.exe
+D:\Programming\C++ Itstep\VS\dz3\dz3\bin\Debug\net8.0\dz3.deps.json
+D:\Programming\C++ Itstep\VS\dz3\dz3\bin\Debug\net8.0\dz3.runtimeconfig.json
+D:\Programming\C++ Itstep\VS\dz3\dz3\bin\Debug\net8.0\dz3.dll
+D:\Programming\C++ Itstep\VS\dz3\dz3\bin\Debug\net8.0\dz3.pdb
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.AssemblyInfoInputs.cache
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.AssemblyInfo.cs
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.csproj.CoreCompileInputs.cache
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.dll
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\refint\dz3.dll
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.pdb
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\dz3.genruntimeconfig.cache
+D:\Programming\C++ Itstep\VS\dz3\dz3\obj\Debug\net8.0\ref\dz3.dll
